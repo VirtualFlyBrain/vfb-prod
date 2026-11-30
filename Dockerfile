@@ -32,7 +32,7 @@ RUN sed -i '/bullseye-security/d' /etc/apt/sources.list \
  && apt-get -y update && apt-get -y install tar gzip curl wget zip unzip
 
 COPY loadKB.sh /opt/VFB/
-ADD https://github.com/VirtualFlyBrain/neo4j2owl/releases/download/1.2.3.8-PRE/neo4j2owl.jar /var/lib/neo4j/plugins/neo4j2owl.jar 
+ADD https://github.com/VirtualFlyBrain/neo4j2owl/releases/download/1.2.3.8.1-PRE/neo4j2owl.jar /var/lib/neo4j/plugins/neo4j2owl.jar 
 
 RUN mkdir -p /opt/VFB/backup/ 
 
